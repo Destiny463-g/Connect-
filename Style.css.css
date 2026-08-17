@@ -1,0 +1,392 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff8fa;
+    color: #242424;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ff477e;
+}
+
+.header nav {
+    display: flex;
+    gap: 35px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.header nav a:hover {
+    color: #ff477e;
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255, 248, 250, 0.98),
+            rgba(255, 248, 250, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.small-title {
+    color: #ff477e;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 95px);
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #ff477e;
+}
+
+.hero p:not(.small-title) {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    background: #ff477e;
+    border: none;
+    color: white;
+    padding: 16px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #e93568;
+    transform: translateY(-2px);
+}
+
+/* SECTIONS */
+
+.discover,
+.map-section,
+.matches {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading > p:first-child {
+    color: #ff477e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+}
+
+/* PROFILE CARDS */
+
+.profiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-7px);
+}
+
+.profile-image {
+    height: 330px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.image-one {
+    background-image: url(
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80"
+    );
+}
+
+.image-two {
+    background-image: url(
+        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80"
+    );
+}
+
+.image-three {
+    background-image: url(
+        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80"
+    );
+}
+
+.online {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #24b47e;
+    font-weight: bold;
+}
+
+.profile-info {
+    padding: 22px;
+}
+
+.profile-info h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.profile-info p {
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.profile-info .bio {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 15px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.actions button {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 22px;
+    transition: 0.2s;
+}
+
+.pass-btn {
+    border: 1px solid #ddd;
+    background: white;
+    color: #555;
+}
+
+.like-btn {
+    border: none;
+    background: #ff477e;
+    color: white;
+}
+
+.actions button:hover {
+    transform: scale(1.1);
+}
+
+/* MAP */
+
+.map-section {
+    background: #f7eef1;
+}
+
+.map-description {
+    max-width: 600px;
+    margin: 15px auto 0;
+    color: #666;
+    line-height: 1.6;
+}
+
+.map-container {
+    max-width: 1200px;
+    height: 500px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.location-btn {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    border: none;
+    background: #ff477e;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.location-btn:hover {
+    background: #e93568;
+}
+
+/* MATCHES */
+
+.matches {
+    text-align: center;
+    min-height: 350px;
+}
+
+.match-message {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    color: #777;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* FOOTER */
+
+footer {
+    background: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer p {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+footer small {
+    color: #777;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .header {
+        padding: 0 5%;
+    }
+
+    .header nav {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 7%;
+    }
+
+    .profiles {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .profile-image {
+        height: 350px;
+    }
+
+    .discover,
+    .map-section,
+    .matches {
+        padding: 65px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .map-container {
+        height: 400px;
+    }
+}

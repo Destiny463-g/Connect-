@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEET - Let's Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">MEET<span>.</span></div>
+
+        <nav>
+            <a href="#discover">Discover</a>
+            <a href="#map">Map</a>
+            <a href="#matches">Matches</a>
+        </nav>
+
+        <button class="menu-btn">☰</button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="small-title">WELCOME TO MEET</p>
+
+            <h1>Let's <span>connect.</span></h1>
+
+            <p>
+                Discover interesting people around you,
+                make meaningful connections and find someone special.
+            </p>
+
+            <button class="primary-btn" onclick="scrollToDiscover()">
+                Start Connecting
+            </button>
+        </div>
+    </section>
+
+    <!-- Discover Section -->
+    <section id="discover" class="discover">
+
+        <div class="section-heading">
+            <p>DISCOVER</p>
+            <h2>People you may like</h2>
+        </div>
+
+        <div class="profiles">
+
+            <div class="profile-card">
+                <div class="profile-image image-one">
+                    <span class="online">● Online</span>
+                </div>
+
+                <div class="profile-info">
+                    <h3>Amara, 25</h3>
+                    <p>📍 Abuja, Nigeria</p>
+                    <p class="bio">
+                        Loves music, travelling and good conversations.
+                    </p>
+
+                    <div class="actions">
+                        <button class="pass-btn" onclick="passProfile(this)">
+                            ✕
+                        </button>
+
+                        <button class="like-btn" onclick="likeProfile(this)">
+                            ♥
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-image image-two">
+                    <span class="online">● Online</span>
+                </div>
+
+                <div class="profile-info">
+                    <h3>Daniel, 28</h3>
+                    <p>📍 Abuja, Nigeria</p>
+                    <p class="bio">
+                        Tech enthusiast, foodie and adventure lover.
+                    </p>
+
+                    <div class="actions">
+                        <button class="pass-btn" onclick="passProfile(this)">
+                            ✕
+                        </button>
+
+                        <button class="like-btn" onclick="likeProfile(this)">
+                            ♥
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-image image-three">
+                    <span class="online">● Online</span>
+                </div>
+
+                <div class="profile-info">
+                    <h3>Sophia, 26</h3>
+                    <p>📍 Abuja, Nigeria</p>
+                    <p class="bio">
+                        Creative, ambitious and always ready for a new adventure.
+                    </p>
+
+                    <div class="actions">
+                        <button class="pass-btn" onclick="passProfile(this)">
+                            ✕
+                        </button>
+
+                        <button class="like-btn" onclick="likeProfile(this)">
+                            ♥
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="map" class="map-section">
+
+        <div class="section-heading">
+            <p>EXPLORE</p>
+            <h2>Connect around you</h2>
+
+            <p class="map-description">
+                Discover potential connections in your area.
+                Allow MEET to access your location to find people nearby.
+            </p>
+        </div>
+
+        <div class="map-container">
+
+            <!-- Google Maps -->
+            <iframe
+                id="googleMap"
+                src="https://www.google.com/maps?q=Abuja,Nigeria&output=embed"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <button class="location-btn" onclick="findMyLocation()">
+                📍 Find my location
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Matches -->
+    <section id="matches" class="matches">
+
+        <div class="section-heading">
+            <p>YOUR CONNECTIONS</p>
+            <h2>Start a conversation</h2>
+        </div>
+
+        <div id="matchMessage" class="match-message">
+            Your matches will appear here when you like someone.
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">MEET<span>.</span></div>
+
+        <p>Let's connect. ❤️</p>
+
+        <small>
+            © 2026 MEET. All rights reserved.
+        </small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
